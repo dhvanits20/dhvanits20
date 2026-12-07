@@ -32,7 +32,7 @@
 | :--- | :--- | :--- | :--- |
 | 🎮 **[ENDGAME (`UDP-Project`)](https://github.com/dhvanits20/UDP-Project)** | Full-Stack & Sandbox Security | `MERN` `WebAssembly` `Three.js` `JWT/Bcrypt` | Runs HTML5, `.jar` (CheerpJ), `.py` (Pyodide) & 3D apps in-browser with RBAC, anti-tamper `/uploads` protection & Gemini AI |
 | 🛡️ **[Suraksha Saathi AI](https://github.com/dhvanits20/suraksha-saathi-demo)** | AI & Fraud Security | `React` `Vite` `n8n` `Gemini API` | Multilingual AI Guardian detecting scam calls, fake UPI collect requests & phishing (*The Maverick Effect Challenge*) |
-| 📸 **[For-Papa](https://github.com/dhvanits20/for-papa)** | Full-Stack & Cloud | `FastAPI` `MongoDB` `React` `Docker` | Containerized memory & media platform with async FastAPI, JWT auth & Cloudinary ([Live Demo](https://for-papa.vercel.app)) |
+| 📸 **[CloudMedia](https://github.com/dhvanits20/cloudmedia)** | Full-Stack & Cloud | `FastAPI` `MongoDB` `React` `Docker` | Containerized asset & memory platform with async FastAPI, JWT auth & Cloudinary ([Live Demo](https://cloudmedia-platform.vercel.app)) |
 | 🚄 **[The Sentinel Rail-Grid](https://github.com/dhvanits20/paper-poster)** | Research & Smart Systems | `AI-Vision` `RFID` `Motion Demo` | ICMOTARSS-2026 international conference research paper, poster & AI train security system animations |
 | 🌐 **[Developer Portfolio](https://github.com/dhvanits20/portfolio)** | UI Motion & Frontend | `React 19` `Tailwind v4` `Framer Motion` | Interactive portfolio with scroll-linked SVG timeline, SPI tracker & downloadable ATS resume |
 | 🤖 **[NexusAI Smart Campus](https://github.com/dhvanits20/technofest)** | Hackathon Web App | `HTML5` `CSS3` `JavaScript` | AI-powered smart campus assistant built for *TECHNOFEST 2026* (Ganpat University) |
