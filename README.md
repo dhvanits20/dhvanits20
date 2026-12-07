@@ -21,7 +21,7 @@
 - 🎓 **B.Sc. IT (Integrated)** at **LJ University, Ahmedabad** — entering **6th Semester** *(Sem 5 Cyber Security Specialization | Sem 4 SPI: `9.17`)*
 - 💼 **Former Website & Operations Intern** at **LJ University (LJICA)** *(Feb–Nov 2026)* — built the live [Placement & IT Section](https://ljku.edu.in/website-placement-home), handled `100+` prospective student inquiries/day, and built Power BI & Excel dashboards
 - 🛡️ **Examination Supervisor** under **Tata Consultancy Services (TCS)** — supervised CMAT, NEET PG, Railway & Pharmaceutical exams
-- 📄 **Published Researcher** — co-authored *"The Sentinel Rail-Grid"* (**ICMOTARSS-2026**, LJKU & IFERP Academy, 16 CPD hrs)
+- 📄 **Research Presenter** — co-authored *"The Sentinel Rail-Grid"* (**ICMOTARSS-2026**, LJKU & IFERP Academy)
 - 🎬 **Creative Side:** Passionate about **UI Motion (Framer Motion, Three.js, AOS)** & **Video/Design Editing**
 
 ---
@@ -54,7 +54,7 @@
 </details>
 
 <details>
-<summary><b>📈 Academic SPI Trajectory & Competitive Exam Prep</b></summary>
+<summary><b>📈 Academic SPI Trajectory</b></summary>
 <br/>
 
 | Semester | SPI | Status |
@@ -64,9 +64,6 @@
 | Semester 3 | `8.21` | Completed |
 | Semester 4 | **`9.17`** | Completed |
 | Semester 5 (Cyber Security) | *Awaited* | Exams Completed |
-
-- Also actively preparing for **CMAT**, **DET**, and **CUET** management/postgraduate entrance examinations.
-
 </details>
 
 <details>
@@ -74,7 +71,7 @@
 <br/>
 
 - **Hackathons:** *Adobe University Hackathon* (Adobe / Unstop, Aug 2026) • *The Maverick Effect Challenge* (`Suraksha Saathi AI`) • *TECHNOFEST 2026* (Ganpat University — Web App Dev Using AI Tools & Startup Pitch)
-- **Conferences & Memberships:** *ICMOTARSS-2026* Paper & Poster Presenter (16 CPD hrs) • *ICRAECA-2025* Volunteer • **IEEE Student Member** (Gujarat Section, `#102485428`)
+- **Conferences & Memberships:** *ICMOTARSS-2026* Paper & Poster Presenter • **IEEE Student Member** (Gujarat Section)
 - **Certifications:** Deloitte *Cyber* & *Data Analytics* (Forage) • IBM *Introduction to Data Analytics* • Yonsei *IoT Wireless & Cloud* • Microsoft *365 Fundamentals (Honors)* • UC Santa Cruz *C / C++* • UMich *HTML5 / CSS3 / JS* • Oracle *SQL* • Ganpat Univ. *Smart AI, Safe AI* • Simplilearn *Business Analytics with Excel*
 - 👉 Browse all certificates in **[`dhvanits20/my-certificates`](https://github.com/dhvanits20/my-certificates)**
 
