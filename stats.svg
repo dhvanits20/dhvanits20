@@ -1,0 +1,20 @@
+<svg width="460" height="195" viewBox="0 0 460 195" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="458" height="193" rx="10" fill="#0d1117" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="24" y="34" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="17" font-weight="700" fill="#ef4444">Dhvanit Shah&apos;s GitHub Stats</text>
+
+  <text x="26" y="68" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13.5" font-weight="600" fill="#e4e4e7">★  Total Stars Earned:</text>
+  <text x="275" y="68" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13.5" font-weight="700" fill="#ffffff">5</text>
+
+  <text x="26" y="96" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13.5" font-weight="600" fill="#e4e4e7">⚡  Contributions (2026):</text>
+  <text x="275" y="96" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13.5" font-weight="700" fill="#ffffff">76</text>
+
+  <text x="26" y="124" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13.5" font-weight="600" fill="#e4e4e7">📦  Total Repositories:</text>
+  <text x="275" y="124" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13.5" font-weight="700" fill="#ffffff">25 (13 Public)</text>
+
+  <text x="26" y="152" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13.5" font-weight="600" fill="#e4e4e7">🚀  Commit Contributions:</text>
+  <text x="275" y="152" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13.5" font-weight="700" fill="#ffffff">63</text>
+
+  <circle cx="408" cy="105" r="32" fill="none" stroke="#27272a" stroke-width="6"/>
+  <circle cx="408" cy="105" r="32" fill="none" stroke="#ef4444" stroke-width="6" stroke-dasharray="162 202" stroke-linecap="round" transform="rotate(-90 408 105)"/>
+  <text x="408" y="111" text-anchor="middle" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="17" font-weight="800" fill="#ffffff">A+</text>
+</svg>
