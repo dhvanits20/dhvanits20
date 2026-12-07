@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=EF4444&center=true&vCenter=true&width=720&lines=Cyber+Security+Specialization+(B.Sc.+IT+Sem+5+%40+LJ+University);Full-Stack+Engineer+%7C+MERN+%E2%80%A2+FastAPI+%E2%80%A2+PHP%2FLaravel;ICMOTARSS-2026+Researcher+%7C+Hackathon+Builder;UI+Animation+(Framer+Motion%2C+Three.js)+%26+Creative+Editing" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=EF4444&center=true&vCenter=true&width=820&lines=Cyber+Security+Specialization+(B.Sc.+IT+Sem+5+%40+LJ+University);Full-Stack+Engineer+%7C+MERN+%E2%80%A2+FastAPI+%E2%80%A2+PHP%2FLaravel;ICMOTARSS-2026+Researcher+%7C+Hackathon+Builder;UI+Motion+(Framer+Motion%2C+Three.js)+%26+Video+Editing" alt="Typing SVG" />
   </a>
 </p>
 
@@ -13,7 +13,6 @@
   <a href="https://portfolio-dhvanit-s-projects1.vercel.app"><img src="https://img.shields.io/badge/Portfolio-DC2626?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="mailto:dhvanitcshah172006@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=EF4444" alt="Email"/></a>
   <a href="https://github.com/dhvanits20/my-certificates"><img src="https://img.shields.io/badge/Certificates_Vault-0F172A?style=for-the-badge&logo=googledocs&logoColor=white" alt="Certificates"/></a>
-  <img src="https://komarev.com/ghpvc/?username=dhvanits20&color=dc2626&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 ---
@@ -107,9 +106,10 @@
 
 ### 📊 GitHub Analytics
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dhvanits20&show_icons=true&theme=radical&bg_color=0d1117&border_color=dc2626&title_color=ef4444&icon_color=ef4444&text_color=e4e4e7&hide_border=false" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhvanits20&layout=compact&theme=radical&bg_color=0d1117&border_color=dc2626&title_color=ef4444&text_color=e4e4e7" alt="Top Languages" />
+  <img height="175" src="./stats.svg" alt="GitHub Stats" />
+  <img height="175" src="./langs.svg" alt="Top Languages" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=dhvanits20&theme=radical&background=0d1117&border=dc2626&ring=ef4444&fire=ef4444&currStreakLabel=ef4444" alt="GitHub Streak" />
 </p>
+
