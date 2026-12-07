@@ -1,0 +1,11 @@
+<svg width="460" height="195" viewBox="0 0 460 195" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="bar-clip"><rect x="24" y="54" width="412" height="9" rx="4.5"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="458" height="193" rx="10" fill="#0d1117" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="24" y="34" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="17" font-weight="700" fill="#ef4444">Most Used Languages</text>
+  <g clip-path="url(#bar-clip)">
+    <rect x="24.0" y="54" width="275.5" height="9" fill="#b07219"/><rect x="299.5" y="54" width="58.9" height="9" fill="#e34c26"/><rect x="358.5" y="54" width="28.2" height="9" fill="#4F5D95"/><rect x="386.7" y="54" width="19.7" height="9" fill="#f1e05a"/><rect x="406.4" y="54" width="12.2" height="9" fill="#f7523f"/><rect x="418.6" y="54" width="8.7" height="9" fill="#563d7c"/>
+  </g>
+  <circle cx="28" cy="91" r="5" fill="#b07219"/><text x="41" y="95" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12.5" font-weight="600" fill="#e4e4e7">Java <tspan fill="#a1a1aa">66.9%</tspan></text><circle cx="233" cy="91" r="5" fill="#e34c26"/><text x="246" y="95" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12.5" font-weight="600" fill="#e4e4e7">HTML <tspan fill="#a1a1aa">14.3%</tspan></text><circle cx="28" cy="119" r="5" fill="#4F5D95"/><text x="41" y="123" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12.5" font-weight="600" fill="#e4e4e7">PHP <tspan fill="#a1a1aa">6.8%</tspan></text><circle cx="233" cy="119" r="5" fill="#f1e05a"/><text x="246" y="123" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12.5" font-weight="600" fill="#e4e4e7">JavaScript <tspan fill="#a1a1aa">4.8%</tspan></text><circle cx="28" cy="147" r="5" fill="#f7523f"/><text x="41" y="151" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12.5" font-weight="600" fill="#e4e4e7">Blade <tspan fill="#a1a1aa">3.0%</tspan></text><circle cx="233" cy="147" r="5" fill="#563d7c"/><text x="246" y="151" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12.5" font-weight="600" fill="#e4e4e7">CSS <tspan fill="#a1a1aa">2.1%</tspan></text>
+</svg>
